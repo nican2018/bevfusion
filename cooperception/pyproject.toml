@@ -1,0 +1,21 @@
+[project]
+name = "cooperception"
+version = "0.1.0"
+description = "Distributed cooperative perception with uncertainty-aware latent embeddings"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "opencv-python-headless>=4.8"
+]
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cooperception*"]
